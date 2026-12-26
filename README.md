@@ -27,10 +27,9 @@ Works well on mobile; layout is tuned for gym use.
 
 ## Project structure
 
-| File        | Purpose                          |
-| ----------- | -------------------------------- |
+| File         | Purpose                          |
+| ------------ | -------------------------------- |
 | `index.html` | App UI, workout split, and logic |
-| `.gitignore` | Ignores `.DS_Store` and similar  |
 
 ## Data & privacy
 
